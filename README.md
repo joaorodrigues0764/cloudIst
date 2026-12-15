@@ -96,11 +96,11 @@ The public test scripts in `public-tests/` need `cpulimit` installed.
 
 ```sh
 cd part2-client-server
-make -C cloudIst
+make -C server
 make -C client
 
 # terminal 1: start the server (2 servers, 2 concurrent clients)
-./cloudIst/cloudIST 2 8192 100 4 2 2 /tmp/cloudist-register
+./server/cloudIST 2 8192 100 4 2 2 /tmp/cloudist-register
 
 # terminal 2: run a client interactively (type H for help)
 ./client/client 1 /tmp/c1-req /tmp/c1-resp /tmp/cloudist-register
