@@ -10,4 +10,4 @@
 #define MAX_RESERVATIONS_ITEMS 32
 #define MAX_RESERVATION_VMS    128
 
-#define CLOUDIST_ROOT "/tmp/CloudIST-118428"
+#define CLOUDIST_ROOT "/tmp/CloudIST"
